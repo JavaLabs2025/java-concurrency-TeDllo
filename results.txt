@@ -1,0 +1,29 @@
+OrderedSpoonService + SimpleWaiterService
+Total time: 23217 ms
+Delta: 55.76%
+[8.16, 9.14, 9.35, 9.65, 10.04, 10.34, 10.9, 11.54, 12.71, 8.17]
+
+OrderedSpoonService + SimpleWaiterService (discuss time > eat time)
+Total time: 12609 ms
+Delta: 4.57%
+[9.85, 9.97, 9.88, 9.85, 9.96, 9.94, 10.22, 10.14, 10.3, 9.89]
+
+LimitedSpoonService + SimpleWaiterService
+Total time: 72404 ms
+Delta: 0.20%
+[10.0, 10.0, 9.99, 9.99, 10.0, 10.01, 10.01, 10.0, 10.0, 10.0]
+
+OrderedSpoonService + PrioritizedWaiterService (10%)
+Total time: 23475 ms
+Delta: 59.88%
+[8.11, 9.01, 9.31, 9.73, 9.94, 10.38, 10.92, 11.55, 12.95, 8.1]
+
+OrderedSpoonService + PrioritizedWaiterService (1%)
+Total time: 27421 ms
+Delta: 10.88%
+[9.28, 9.77, 9.95, 10.27, 10.29, 10.29, 10.29, 10.29, 10.29, 9.28]
+
+LimitedSpoonService + PrioritizedWaiterService (1%)
+Total time: 79718 ms
+Delta: 0.20%
+[10.0, 10.0, 10.0, 9.99, 10.01, 10.01, 10.0, 10.0, 10.0, 9.99]
